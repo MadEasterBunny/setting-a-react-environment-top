@@ -4,10 +4,15 @@ import './index.css'
 import App from './App.jsx'
 import Greeting from './Greeting.jsx'
 import { Food } from './Food.jsx'
+import { List } from './Test.jsx'
+
+const animals = ["Lion", "Cow", "Snake", "Lizard"];
+// const animals = [];
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
     <Greeting />
     <Food />
+    <List animals={animals}/>
   </StrictMode>,
 )
